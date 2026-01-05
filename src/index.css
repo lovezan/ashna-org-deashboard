@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ashna AI Design System - Futuristic Minimalism with Purple Accents */
+
+@layer base {
+  :root {
+    /* Background hierarchy */
+    --background: 0 0% 98%;
+    --foreground: 240 10% 10%;
+    
+    /* Card surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 10%;
+    
+    /* Popover surfaces */
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+    
+    /* Primary - Purple accent */
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary - Soft neutral */
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 10% 10%;
+    
+    /* Muted - Subtle backgrounds */
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 46%;
+    
+    /* Accent - Subtle purple tint */
+    --accent: 262 83% 97%;
+    --accent-foreground: 262 83% 35%;
+    
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Borders & Inputs */
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 262 83% 58%;
+    
+    --radius: 0.75rem;
+    
+    /* Sidebar - Light floating feel */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 240 10% 30%;
+    --sidebar-primary: 262 83% 58%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 262 83% 97%;
+    --sidebar-accent-foreground: 262 83% 35%;
+    --sidebar-border: 240 6% 92%;
+    --sidebar-ring: 262 83% 58%;
+    
+    /* Custom tokens for Ashna AI */
+    --navbar-background: 0 0% 100%;
+    --navbar-border: 240 6% 92%;
+    --content-background: 240 5% 97%;
+    --shadow-soft: 240 6% 85%;
+    --shadow-glow: 262 83% 80%;
+  }
+
+  .dark {
+    --background: 240 10% 6%;
+    --foreground: 0 0% 95%;
+    
+    --card: 240 10% 10%;
+    --card-foreground: 0 0% 95%;
+    
+    --popover: 240 10% 10%;
+    --popover-foreground: 0 0% 95%;
+    
+    --primary: 262 83% 65%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 240 5% 18%;
+    --secondary-foreground: 0 0% 95%;
+    
+    --muted: 240 5% 18%;
+    --muted-foreground: 240 4% 65%;
+    
+    --accent: 262 50% 20%;
+    --accent-foreground: 262 83% 80%;
+    
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 240 5% 20%;
+    --input: 240 5% 20%;
+    --ring: 262 83% 65%;
+    
+    --sidebar-background: 240 10% 8%;
+    --sidebar-foreground: 0 0% 85%;
+    --sidebar-primary: 262 83% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 262 50% 15%;
+    --sidebar-accent-foreground: 262 83% 80%;
+    --sidebar-border: 240 5% 18%;
+    --sidebar-ring: 262 83% 65%;
+    
+    --navbar-background: 240 10% 8%;
+    --navbar-border: 240 5% 18%;
+    --content-background: 240 10% 6%;
+    --shadow-soft: 0 0% 0%;
+    --shadow-glow: 262 83% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 4px 20px -4px hsl(var(--shadow-soft) / 0.3);
+  }
+  
+  .shadow-glow {
+    box-shadow: 0 0 30px -5px hsl(var(--shadow-glow) / 0.2);
+  }
+  
+  .glass {
+    backdrop-filter: blur(10px);
+    background: hsl(var(--card) / 0.8);
+  }
+}
